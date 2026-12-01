@@ -1,15 +1,45 @@
-# 💫 About Me:
-Jiya Unadkat<br><br>Full Stack Developer | Computer Engineering Student<br><br>I’m currently pursuing B.Tech in Computer Engineering, with a strong interest in software development, full-stack technologies, and building innovative solutions.<br><br>I enjoy transforming ideas into real-world applications, exploring emerging technologies, and continuously improving my technical and problem-solving skills.<br><br>About Me<br><br>* Currently pursuing B.Tech in Computer Engineering.<br>* Interested in Full Stack Development and Software Engineering.<br>* Building responsive, dynamic, and user-friendly applications.<br>* Exploring Artificial Intelligence and Machine Learning.<br>* Interested in hackathons, coding challenges, and collaborative development.<br>* Always learning and experimenting with new technologies.<br><br>Featured Projects<br><br>RepoMind<br>Repository analysis platform built using Java, Spring Boot, React, and PostgreSQL.<br>View Repository<br><br>Devora<br>Online coding platform featuring a Java-based coding judge, DSA practice, and placement preparation tracking.<br>View Repository | Live Demo<br><br>Gemini AI Clone<br>AI-powered conversational application built using React and Google Gemini API.<br><br>Infinity Dreamscapes<br>AI-powered text-to-image generation platform.<br><br>DLDS<br>Data Leakage Detection System developed using ASP.NET Core MVC and C#.<br><br>⸻<br><br>“Turning ideas into reality through code.”
+## Jiya Unadkat
 
+Computer engineering student and software developer. I build full-stack systems end to end and I am working towards research in machine learning and artificial intelligence.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jiya-unadkat-55647931a/ ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:unadkatjiya@gmail.com) 
+[Portfolio](https://myportfolio-seven-ebon-40.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jiya-unadkat-55647931a/) · [Email](mailto:unadkatjiya@gmail.com)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Jiya9115&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Jiya9115&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jiya9115&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About me
+
+- I work across the stack: back ends in Java with Spring Boot, Node.js with Express, and C# with ASP.NET Core; front ends in React and TypeScript.
+- I am most interested in software that reasons about other software and data: static code analysis, activity monitoring, and LLM-backed tools that cite their sources.
+- My coursework in probability and statistics, linear algebra and discrete mathematics is the foundation I want to build ML research on.
+- Open to research internships, software engineering internships and collaborations.
+
+### Research interests
+
+- Machine learning and artificial intelligence
+- Applying learning-based methods to software engineering and security problems
+- Grounded use of large language models: answers that can be traced back to source material
+
+### Selected projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [RepoMind](https://github.com/Jiya9115/RepoMind) | Repository intelligence platform. Parses Java code into ASTs, computes cyclomatic complexity and commit churn to find technical-debt hotspots, runs static security checks, and answers questions about a codebase with file and line citations. | Java 21, Spring Boot 3, React, TypeScript, PostgreSQL, JavaParser, JGit, Gemini API |
+| [Devora](https://github.com/Jiya9115/devora) | Online judge for Java with a Docker sandbox and hidden test cases, combined with a placement-preparation dashboard, application board and practice log. | Node.js, Express, SQLite, Docker, GitHub Actions |
+| [Infinity Dreamscapes](https://github.com/Jiya9115/infinity-dreamscapes-main) | Text-to-image generation platform using Stable Diffusion through a serverless edge function, with authentication and a credit-based usage model. | React, TypeScript, Supabase, Hugging Face Inference API, Stripe (test mode) |
+| [DLDS](https://github.com/Jiya9115/DATA-LEAKAGE-DETECTION-SYSTEM) | Data Leakage Detection System. Real-time folder monitoring with explainable risk scoring, alerts and an audit trail. Team project. | ASP.NET Core MVC, C#, EF Core, SQL Server |
+| [Gemini chat](https://github.com/Jiya9115/gemini-clone) | Conversational interface for the Google Gemini large language model. | React, Vite, Gemini API |
+
+### Technical skills
+
+| Area | Tools |
+|---|---|
+| Languages | Python, Java, C, C#, JavaScript, TypeScript, SQL |
+| Back end | Spring Boot, Node.js, Express, ASP.NET Core MVC |
+| Front end | React, Vite, Tailwind CSS, Bootstrap, HTML, CSS |
+| Data | PostgreSQL, MySQL, SQL Server, SQLite, MongoDB, Supabase |
+| AI | Google Gemini API, Hugging Face Inference API, NumPy, Pandas |
+| Tooling | Git, GitHub Actions, Docker, AWS EC2, Vercel |
+
+### Currently
+
+Deepening my machine learning foundations and looking for a summer research placement in ML and AI.
